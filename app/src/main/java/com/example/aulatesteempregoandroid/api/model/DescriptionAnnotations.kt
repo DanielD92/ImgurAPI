@@ -1,0 +1,3 @@
+package com.example.aulatesteempregoandroid.api.model
+
+class DescriptionAnnotations
